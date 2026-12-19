@@ -1,0 +1,350 @@
+{
+ "categories": [
+  "Pains, pizzas & pâtes",
+  "Plats principaux",
+  "Entrées, soupes & accompagnements",
+  "Desserts & boissons"
+ ],
+ "recipes": [
+  {
+   "id": "r1",
+   "title": "Baguettes “5 minutes” avec levure fraîche",
+   "category": "Pains, pizzas & pâtes",
+   "tags": "boulangerie · baguettes · levure fraîche",
+   "thumb": "thumbs/r1.webp",
+   "pages": [
+    "pages/r1-0.webp",
+    "pages/r1-1.webp"
+   ],
+   "added": "2026-11-01"
+  },
+  {
+   "id": "r2",
+   "title": "Pain au Chorizo au Monsieur Cuisine",
+   "category": "Pains, pizzas & pâtes",
+   "tags": "pain · chorizo · cocotte",
+   "thumb": "thumbs/r2.webp",
+   "pages": [
+    "pages/r2-0.webp",
+    "pages/r2-1.webp"
+   ],
+   "added": "2026-11-01"
+  },
+  {
+   "id": "r3",
+   "title": "Pizza Shaun Express",
+   "category": "Pains, pizzas & pâtes",
+   "tags": "pizza · pâte fraîche · four chaud",
+   "thumb": "thumbs/r3.webp",
+   "pages": [
+    "pages/r3-0.webp",
+    "pages/r3-1.webp"
+   ],
+   "added": "2026-11-01"
+  },
+  {
+   "id": "r4",
+   "title": "Pasta Carbonara",
+   "category": "Pains, pizzas & pâtes",
+   "tags": "pâtes · lardons · fromage",
+   "thumb": "thumbs/r4.webp",
+   "pages": [
+    "pages/r4-0.webp",
+    "pages/r4-1.webp"
+   ],
+   "added": "2026-11-01"
+  },
+  {
+   "id": "r5",
+   "title": "Spaghetti Bolognaise de Shaun",
+   "category": "Pains, pizzas & pâtes",
+   "tags": "pâtes · bœuf · sauce tomate",
+   "thumb": "thumbs/r5.webp",
+   "pages": [
+    "pages/r5-0.webp",
+    "pages/r5-1.webp"
+   ],
+   "added": "2026-11-01"
+  },
+  {
+   "id": "r6",
+   "title": "Lo Mein",
+   "category": "Pains, pizzas & pâtes",
+   "tags": "nouilles · bœuf · wok",
+   "thumb": "thumbs/r6.webp",
+   "pages": [
+    "pages/r6-0.webp",
+    "pages/r6-1.webp"
+   ],
+   "added": "2026-11-01"
+  },
+  {
+   "id": "r7",
+   "title": "Saumon mariné aux nouilles chinoises",
+   "category": "Plats principaux",
+   "tags": "saumon · nouilles · légumes",
+   "thumb": "thumbs/r7.webp",
+   "pages": [
+    "pages/r7-0.webp",
+    "pages/r7-1.webp"
+   ],
+   "added": "2026-11-01"
+  },
+  {
+   "id": "r8",
+   "title": "Sushis",
+   "category": "Plats principaux",
+   "tags": "saumon · riz · japonais",
+   "thumb": "thumbs/r8.webp",
+   "pages": [
+    "pages/r8-0.webp",
+    "pages/r8-1.webp"
+   ],
+   "added": "2026-11-01"
+  },
+  {
+   "id": "r9",
+   "title": "Bœuf Bourguignon",
+   "category": "Plats principaux",
+   "tags": "bœuf · vin rouge · autocuiseur",
+   "thumb": "thumbs/r9.webp",
+   "pages": [
+    "pages/r9-0.webp",
+    "pages/r9-1.webp"
+   ],
+   "added": "2026-11-01"
+  },
+  {
+   "id": "r10",
+   "title": "Butter Chicken",
+   "category": "Plats principaux",
+   "tags": "poulet · épices · Instant Pot",
+   "thumb": "thumbs/r10.webp",
+   "pages": [
+    "pages/r10-0.webp",
+    "pages/r10-1.webp"
+   ],
+   "added": "2026-11-01"
+  },
+  {
+   "id": "r11",
+   "title": "Poêlée Cajun au Poulet",
+   "category": "Plats principaux",
+   "tags": "poulet · pommes de terre · cajun",
+   "thumb": "thumbs/r11.webp",
+   "pages": [
+    "pages/r11-1.webp",
+    "pages/r11-0.webp"
+   ],
+   "added": "2026-11-01"
+  },
+  {
+   "id": "r12",
+   "title": "Poulet entier façon rôti à l’Instant Pot",
+   "category": "Plats principaux",
+   "tags": "poulet entier · Instant Pot · rôti",
+   "thumb": "thumbs/r12.webp",
+   "pages": [
+    "pages/r12-0.webp",
+    "pages/r12-1.webp"
+   ],
+   "added": "2026-11-01"
+  },
+  {
+   "id": "r13",
+   "title": "Filet mignon à la forestière",
+   "category": "Plats principaux",
+   "tags": "porc · champignons · crème",
+   "thumb": "thumbs/r13.webp",
+   "pages": [
+    "pages/r13-0.webp",
+    "pages/r13-1.webp"
+   ],
+   "added": "2026-11-01"
+  },
+  {
+   "id": "r29",
+   "title": "Porc caramélisé",
+   "category": "Plats principaux",
+   "tags": "porc · caramel · sauce de poisson",
+   "thumb": "thumbs/r29.webp",
+   "pages": [
+    "pages/r29-0.webp",
+    "pages/r29-1.webp"
+   ],
+   "added": "2026-11-01"
+  },
+  {
+   "id": "r14",
+   "title": "Pâté Maison by Shaun",
+   "category": "Entrées, soupes & accompagnements",
+   "tags": "terrine · porc · foie de volaille",
+   "thumb": "thumbs/r14.webp",
+   "pages": [
+    "pages/r14-0.webp",
+    "pages/r14-1.webp"
+   ],
+   "added": "2026-11-01"
+  },
+  {
+   "id": "r15",
+   "title": "Verrines au saumon fumé et à l’avocat",
+   "category": "Entrées, soupes & accompagnements",
+   "tags": "verrines · saumon fumé · avocat",
+   "thumb": "thumbs/r15.webp",
+   "pages": [
+    "pages/r15-0.webp",
+    "pages/r15-1.webp"
+   ],
+   "added": "2026-11-01"
+  },
+  {
+   "id": "r16",
+   "title": "Soupe turque aux lentilles de Shaun",
+   "category": "Entrées, soupes & accompagnements",
+   "tags": "soupe · lentilles corail · batch",
+   "thumb": "thumbs/r16.webp",
+   "pages": [
+    "pages/r16-0.webp",
+    "pages/r16-1.webp"
+   ],
+   "added": "2026-11-01"
+  },
+  {
+   "id": "r17",
+   "title": "Légumes rôtis",
+   "category": "Entrées, soupes & accompagnements",
+   "tags": "légumes · four · herbes",
+   "thumb": "thumbs/r17.webp",
+   "pages": [
+    "pages/r17-0.webp"
+   ],
+   "added": "2026-11-01"
+  },
+  {
+   "id": "r18",
+   "title": "Poivrons rouges grillés au four à pizza",
+   "category": "Entrées, soupes & accompagnements",
+   "tags": "poivrons · marinade · tapas",
+   "thumb": "thumbs/r18.webp",
+   "pages": [
+    "pages/r18-0.webp",
+    "pages/r18-1.webp"
+   ],
+   "added": "2026-11-01"
+  },
+  {
+   "id": "r19",
+   "title": "Carottes râpées sauce aigre-douce",
+   "category": "Entrées, soupes & accompagnements",
+   "tags": "salade · citron · menthe · coriandre",
+   "thumb": "thumbs/r19.webp",
+   "pages": [
+    "pages/r19-0.webp"
+   ],
+   "added": "2026-11-01"
+  },
+  {
+   "id": "r20",
+   "title": "Vietnamese Pickled Bean Sprouts",
+   "category": "Entrées, soupes & accompagnements",
+   "tags": "pickle · pousses de soja · vinaigre",
+   "thumb": "thumbs/r20.webp",
+   "pages": [
+    "pages/r20-0.webp"
+   ],
+   "added": "2026-11-01"
+  },
+  {
+   "id": "r21",
+   "title": "Pickled Red Onions maison à la Shaun",
+   "category": "Entrées, soupes & accompagnements",
+   "tags": "condiment · oignons rouges · vinaigre",
+   "thumb": "thumbs/r21.webp",
+   "pages": [
+    "pages/r21-0.webp"
+   ],
+   "added": "2026-11-01"
+  },
+  {
+   "id": "r22",
+   "title": "Gâteau Éliane",
+   "category": "Desserts & boissons",
+   "tags": "gâteau · chocolat · moule à roulé",
+   "thumb": "thumbs/r22.webp",
+   "pages": [
+    "pages/r22-0.webp",
+    "pages/r22-1.webp"
+   ],
+   "added": "2026-11-01"
+  },
+  {
+   "id": "r23",
+   "title": "Brownies",
+   "category": "Desserts & boissons",
+   "tags": "brownies · chocolat · noisettes",
+   "thumb": "thumbs/r23.webp",
+   "pages": [
+    "pages/r23-0.webp",
+    "pages/r23-1.webp"
+   ],
+   "added": "2026-11-01"
+  },
+  {
+   "id": "r24",
+   "title": "Gaufres de Liège",
+   "category": "Desserts & boissons",
+   "tags": "gaufres · sucre perlé · dessert",
+   "thumb": "thumbs/r24.webp",
+   "pages": [
+    "pages/r24-0.webp",
+    "pages/r24-1.webp"
+   ],
+   "added": "2026-11-01"
+  },
+  {
+   "id": "r25",
+   "title": "Gaufrettes Lagrange Parfaite",
+   "category": "Desserts & boissons",
+   "tags": "gaufrettes · cônes · glace",
+   "thumb": "thumbs/r25.webp",
+   "pages": [
+    "pages/r25-0.webp"
+   ],
+   "added": "2026-11-01"
+  },
+  {
+   "id": "r26",
+   "title": "Muffins au chocolat façon Shaun",
+   "category": "Desserts & boissons",
+   "tags": "muffins · chocolat · dessert",
+   "thumb": "thumbs/r26.webp",
+   "pages": [
+    "pages/r26-0.webp"
+   ],
+   "added": "2026-11-01"
+  },
+  {
+   "id": "r27",
+   "title": "Easy Homemade Oreo Ice Cream",
+   "category": "Desserts & boissons",
+   "tags": "glace · Oreo · sans machine",
+   "thumb": "thumbs/r27.webp",
+   "pages": [
+    "pages/r27-0.webp"
+   ],
+   "added": "2026-11-01"
+  },
+  {
+   "id": "r28",
+   "title": "Vin chaud",
+   "category": "Desserts & boissons",
+   "tags": "boisson · épices · hiver",
+   "thumb": "thumbs/r28.webp",
+   "pages": [
+    "pages/r28-0.webp"
+   ],
+   "added": "2026-11-01"
+  }
+ ]
+}
