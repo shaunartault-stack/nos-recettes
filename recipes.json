@@ -175,6 +175,18 @@
    "added": "2026-11-01"
   },
   {
+   "id": "r30",
+   "title": "Filet mignon sauce raclette",
+   "category": "Plats principaux",
+   "tags": "porc · raclette · pommes de terre",
+   "thumb": "thumbs/r30.webp",
+   "pages": [
+    "pages/r30-0.webp",
+    "pages/r30-1.webp"
+   ],
+   "added": "2026-12-30"
+  },
+  {
    "id": "r14",
    "title": "Pâté Maison by Shaun",
    "category": "Entrées, soupes & accompagnements",
